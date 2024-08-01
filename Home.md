@@ -4,7 +4,7 @@ These pages are intended for technical reference. For information on how to use 
 
 *Table of contents* (partially complete)
 
-1. Keypairs
+1. [Keypairs](https://github.com/Ashy5000/polycash/wiki/Keypairs)
     - Validation
     - Encryption
     - Formatting
