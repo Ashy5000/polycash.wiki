@@ -8,7 +8,7 @@ These pages are intended for technical reference. For information on how to use 
     - Validation
     - Encryption
     - Formatting
-2. Signatures
+2. [Signatures](https://github.com/Ashy5000/polycash/wiki/Signatures)
     - Generation
     - Validation
 3. Transactions
