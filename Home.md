@@ -11,7 +11,7 @@ These pages are intended for technical reference. For information on how to use 
 2. [Signatures](https://github.com/Ashy5000/polycash/wiki/Signatures)
     - Generation
     - Validation
-3. Transactions
+3. [Transactions](https://github.com/Ashy5000/polycash/wiki/Signatures)
     - Validation
     - Types
     - Formatting
