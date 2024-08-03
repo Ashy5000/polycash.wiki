@@ -15,7 +15,7 @@ These pages are intended for technical reference. For information on how to use 
     - Validation
     - Types
     - Formatting
-4. Virtual Machine
+4. [Virtual Machine](https://github.com/Ashy5000/polycash/wiki/Virtual-Machine)
     - Instructions
     - Memory
     - State
